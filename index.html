@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        box-sizing: border-box;
+        margin: 0%;
+        padding: 0%;
+    }
+    .photo-1{
+        height: 810px;
+    }
+    .photo-2{
+        height: 50px;
+        margin-left: 20px;
+        margin-top: 10px;
+    }
+    .photo-3{
+        height: 50px;
+        border-radius: 50px;
+    }
+    .photo-4{
+        height: 30px;
+        border-radius: 50px;
+    }
+    .photo-5{
+        height: 240px;
+        margin-left: 20px;
+        margin-top:3px;
+    }
+    .photo-6{
+        height: 20px;
+    }
+    .photo-7{
+        height: 50px;
+    }
+    .photo-8{
+        height: 50px;
+    }
+    .left-side{
+        background-color: hsl(216, 56%, 98%);
+        width: 250px;
+    }
+    .left{
+        display: flex;
+    }
+    .compose{
+        background-color: hsl(204, 100%, 88%);
+        display: flex;
+        align-items: center;
+        width: 150px;
+        border-radius: 20px;
+        margin-left: 20px;
+        margin-top: 20px;
+    }
+    .inbox{
+        display:flex;
+        align-items: center;
+        background-color: hsl(217, 91%, 91%);
+        width: 210px;
+        border-radius: 30px;
+        height: 40px;
+        padding: 4px;
+        margin-top: 20px;
+        margin-left: 20px;
+    }
+    .for{
+        margin-left: 100px;
+    }
+    .in{
+        margin-left: 10px;
+    }
+    .options{
+        display: flex;
+    }
+    .col{
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+        margin-top: 10px;
+    }
+    .container{
+        display: flex;
+        position: relative;
+    }
+    .search{
+        background-color: hsl(217, 42%, 94%);
+        width: 400px;
+        height: 30px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content:space-between;
+        padding: 7px;
+        margin-left: 100px;
+        margin-top: 5px;
+    }
+    .top{
+        display: flex;
+        justify-content: space-between;
+        background-color: hsl(223, 41%, 97%);
+        width: 1440px;
+        height: 54px;
+    }
+    .lll{
+        display: flex;
+        gap: 90px;
+    }
+    .mail-list{
+    width: 1200px;
+    background-color: #fff;
+    } 
+.mail-item{
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    width:1090px;
+}
+.mail-item:hover{
+    background-color: #f5f7f7;
+}
+.sender{
+    width: 180px;
+    font-weight: bold;
+}
+.subject{
+    flex: 1;
+    color: #333;
+}
+.time{
+    width: 80px;
+    text-align: right;
+    color: #666;
+}
+.mail-item-1{
+    margin-top: 400px;
+}
+
+</style>
+<body>
+    <div class="top">
+          <div class="search">
+            <span>Search all conversations</span>
+            <img class="photo-6" src="smth.png">
+          </div>
+          <div clas="lll">
+            <img class="photo-7" src="settings.png">
+            <img class="photo-8" src="jihx.png">
+          </div>
+        </div>
+    <div class="container">
+        <div class="left">
+            <img class="photo-1" src="left-left.png">
+            <div class="left-side">
+                <img class="photo-2" src="logo.png">
+                <div class="compose">
+                    <img class="photo-3" src="pen.png">
+                    <h4>Compose</h4>
+                </div>
+                <div class="inbox">
+                    <img class="photo-4" src="inbox.png">
+                        <h4 class="in" >Inbox</h4>
+                        <h4 class="for" >49</h4>
+                </div>
+                <div class="options">
+                    <img class="photo-5" src="options.png">
+                    <div class="col">
+                        <h4 style="padding: 0px; margin: 0px;" >Starred</h4>
+                        <h4 style="padding: 0px; margin: 0px;">Snoozed</h4>
+                        <h4 style="padding: 0px; margin: 0px;">Sent</h4>
+                        <h4 style="padding: 0px; margin: 0px;">Drafts</h4>
+                        <h4 style="padding: 0px; margin: 0px;">More</h4>
+                    </div>
+                        
+                </div>
+            </div>
+        </div>
+    <div class="mail-list-1">
+    <div class="mail-item">
+        <div class="sender">SAT</div>
+        <div class="subject">SAT Webinar on Undergraduate Admissions</div>
+        <div class="time">01:02</div>
+    </div>
+
+    <div class="mail-item">
+        <div class="sender">College</div>
+        <div class="subject">Hear from Universities Around the Globe</div>
+        <div class="time">10 Jan</div>
+    </div>
+
+    <div class="mail-item">
+        <div class="sender">Khan Academy</div>
+        <div class="subject">Start a new learning streak today!</div>
+        <div class="time">5 Jan</div>
+    </div>
+
+    <div class="mail-item">
+        <div class="sender">Kahoot!</div>
+        <div class="subject">Welcome to Kahoot!</div>
+        <div class="time">29 Dec</div>
+    </div>
+
+    <div class="mail-item">
+        <div class="sender">College Board</div>
+        <div class="subject">One-time verification code</div>
+        <div class="time">26 Dec</div>
+    </div>
+</div>
+</div>
+
+</body>
+</html>
